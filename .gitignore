@@ -1,0 +1,22 @@
+# JavaScript
+node_modules/
+dist/
+build/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local configuration and generated model artifacts
+.env
+.env.*
+!.env.example
+*.joblib
+# Keep the trained CampusPulse model
+!ml-service/model.joblib
+
+# VS Code local settings
+.vscode/
